@@ -13,7 +13,7 @@ We designed a multi-person online travel planning platform on the mobile termina
 For our work plan and method, we mainly divide it into three parts: research, design & prototyping, and testing.  
 
 
-### 5. Yuteng Niu: Wiki
+### 5. Yuteng Niu: Project Progress in Wiki
 There's already a pretty perfect website for this—TripAd
 
 

@@ -32,3 +32,4 @@ Lily is a busy student with a tight academic schedule but loves to travel with h
 Lily, a busy student, is planning a trip to Tokyo with her friends. Using an all-in-one travel app, she quickly coordinates with her group by gathering everyone's preferences. The app's AI generates a personalized itinerary that balances cultural sites and food experiences. When a weather alert predicts rain, Lily adjusts the plans using the app’s real-time updates, shifting activities accordingly. Her friends review and approve the changes, and the app handles all bookings and cost-splitting, ensuring a seamless and efficient travel experience.
 
 ## User Story
+![story](https://github.com/user-attachments/assets/c6d22275-ecd2-4ac5-9fa4-e5b64ce11dec)

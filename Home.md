@@ -1,1 +1,1 @@
-Welcome to the deco3500-team-project wiki!
+Welcome to the DECO3500-Team 7：Collaborative Travel Planning for Young People Wiki!

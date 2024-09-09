@@ -15,7 +15,7 @@ Later, I will also create a 'discover' section, which is about social interactio
 
 
 ### 5. Yuteng Niu: Project Progress in Wiki
-I am responsible for organizing and uploading all of our team's documents, weekly progress, and task allocations to the wiki; this and future project presentations will also be presented through the wiki. Here are all the processes and detailed task allocations of our group starting from week five. 
+I am responsible for organizing and uploading all of our team's documents, weekly progress, and task allocations to the Wiki; this and future project presentations will also be presented through the wiki. Here are all the processes and detailed task allocations of our group starting from week five. 
 In the past two weeks, our group completed user research and a mid-fidelity prototype. We plan to use this prototype for user testing next, then adjust our functions based on the results. Some features may be too complex to implement, but we will consider presenting them using alternative prototype approaches.
 
 

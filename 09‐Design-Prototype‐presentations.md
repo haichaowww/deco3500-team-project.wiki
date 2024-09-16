@@ -1,4 +1,7 @@
 ## 4a. Design Prototype: Stand-up One
+### The content and format of the presentation
+<img width="917" alt="image" src="https://github.com/user-attachments/assets/fd540f28-787f-4dab-8da4-f6b75b4a7308">
+
 ###  Draft of the presentation
 ####  1. Shuo Zheng: Questionnaire & Observation
 Before this week, we mainly found design opportunities through user survey results. The survey showed that most young people still like to plan and travel with friends. Besides the personalized user features we first thought of, we also found many problems and new design opportunities. For example, many people rely on social media for information and suggestions, which makes it hard to gather and compare information and to coordinate travel plans with their companions. This suggests that features like trip collaboration, personalized recommendations, smart route planning, and budget management could be helpful. We also noticed that users spend a lot of time collecting and comparing information, which reveals more design opportunities, and we discussed these findings.

@@ -22,8 +22,10 @@ I am responsible for organizing and uploading all of our team's documents, weekl
 In the past two weeks, our group completed user research and a mid-fidelity prototype. We plan to use this prototype for user testing next, then adjust our functions based on the results. Some features may be too complex to implement, but we will consider presenting them using alternative prototype approaches.
 
 ###  Feedback from tutors
-1. We were advised to start thinking and planning the functional construction of the project, considering the social & mobile features we want to implement and how to create the mid-fidelity prototype.<be>
-2. We had questions about achieving multi-user online interaction, and the tutor recommended two tools.
+1. We were advised to begin thinking more deeply about the functional construction of the project, specifically focusing on the social and mobile features we plan to implement. The tutors emphasized that it is important to clearly define how these social and mobile functionalities will work in practice and how they will enhance the overall user experience. This includes ensuring that the platform can support real-time interaction, collaboration, and mobile accessibility, which are critical for our target audience.
+2. Additionally, the tutors stressed the importance of moving from a mid-fidelity prototype to a fully functional version, encouraging us to think not just about the visual design but also about the technical aspects needed to bring the prototype to life.
+3. During the session, we raised questions about how to achieve multi-user online interaction, a key aspect of the platform’s collaborative features. In response, the tutors recommended exploring two specific tools: Expo for building mobile applications and WebSocket for enabling real-time, bidirectional communication between users. These tools will be essential in building a seamless, interactive experience for multiple users.<br>
+This feedback will guide our next steps in refining the project, ensuring that both the technical and design aspects are aligned with the overall project goals.
 ## 4b. Design Prototype: Stand-up Two
 ## 4c. Design Prototype: Tradeshow
 ## 4d. Design Prototype: Artefacts

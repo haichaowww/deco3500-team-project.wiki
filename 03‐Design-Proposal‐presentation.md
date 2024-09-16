@@ -43,4 +43,9 @@ For our work plan and method, we mainly divide it into three parts: research, de
 - **Design & Prototyping**: For the design, we will use Figma to create the prototype. During this phase, we will follow the Nielsen Principles.  
 - **Testing**: Using high-fidelity prototypes for testing will help us better understand user experience and interface usability. During the testing, we will provide a storyboard to help participants understand our design. We will collect user suggestions and opinions to improve our product.
 
+## Feedback from tutors
+*  The presentation currently lacks a clear and thorough introduction to the social and mobile concepts that are integral to the project. It’s important to better define and articulate how these concepts will be integrated into the platform. 
+*  Additionally, there is a lack of direct user research—relying solely on literature reviews for understanding the target users is not sufficient. While academic sources provide valuable insights, it’s crucial to gather first-hand data through interviews, surveys, or observational studies to ensure that the features being designed truly meet the needs and behaviors of the actual users.
+*  Despite these gaps, the tutor noted that the domain and the target users are well-chosen, and the overall project has strong potential. With these adjustments and more user-centered research, the project is viable and should continue moving forward.
+
 

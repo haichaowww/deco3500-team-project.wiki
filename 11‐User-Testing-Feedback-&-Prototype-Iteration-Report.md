@@ -1,4 +1,4 @@
-##  [View Full Report](https://github.com/haichaowww/deco3500-team-project/blob/main/User%20Testing%20Feedback%20%26%20Prototype%20Iteration%20Report.docx)
+##  [View Full Report](https://github.com/haichaowww/deco3500-team-project/blob/main/User%20Testing%20Feedback%20%26%20Prototype%20Iteration%20Report.pdf)
 
 | **Issue Category**    | **Task**                         | **Observation**                                                    | **User Quote**                                                                                                                                       | **Severity (1-5)** | **Potential Solution**                                                                                   |
 |-----------------------|----------------------------------|--------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|----------------------------------------------------------------------------------------------------------|

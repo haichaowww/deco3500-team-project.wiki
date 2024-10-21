@@ -72,6 +72,8 @@ Most users (71.79%) hope the travel planning APP has personalized 	recommendatio
 ### User Feedback Improvements 
 
 ### [View in Wiki-09‐Prototype](https://github.com/haichaowww/deco3500-team-project/wiki/09%E2%80%90Prototype)
+### [View in Wiki-12‐User Testing Feedback & Prototype Iteration Report](https://github.com/haichaowww/deco3500-team-project/wiki/12%E2%80%90User-Testing-Feedback-&-Prototype-Iteration-Report)
+### [View in Wiki-14‐Tradeshow User Evaluation](https://github.com/haichaowww/deco3500-team-project/wiki/14%E2%80%90Tradeshow-User-Evaluation)
 
 #### Based on user feedback, we iterated the prototype several times. The following is the feedback from users in the prototype test and the improvements we made:
 1. UI Discoverability: Users had difficulty finding the "Add" button when adding attractions. We solved this problem by increasing the prominence of the "+" icon.

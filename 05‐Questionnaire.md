@@ -1,5 +1,4 @@
-## Questionnaire Results
-[View the Questionnaire Contents and Results](https://github.com/haichaowww/deco3500-team-project/blob/main/Questionnaire%20Results.pdf)
+## [View the Questionnaire Contents and Results](https://github.com/haichaowww/deco3500-team-project/blob/main/Questionnaire%20Results.pdf)
 ## Questionnaire Analysis
 
 A total of **78 valid people** filled out the questionnaire and obtained the results.

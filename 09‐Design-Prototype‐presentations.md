@@ -60,5 +60,24 @@ I am responsible for drawing the prototype iteration after user testing and part
 3. **Map navigation simulation**: The **map navigation feature** can be simulated through UI without needing full functionality implementation, as it does not strongly reflect the **social and mobile concepts**. However, the map feature should still emphasize **user location tracking** and **route planning to attractions**, as these elements effectively demonstrate the **mobile concept**.
 
 
-
 ## 4c. Design Prototype: Tradeshow
+### [View Tradeshow Materials](https://github.com/haichaowww/deco3500-team-project/wiki/13%E2%80%90Tradeshow-materials)
+### Draft of the presentation
+First, our project is a **travel collaboration app** designed for college students. We know that college students' travel needs are different from traditional travelers. Compared with family vacations or business trips, college students pay more attention to **personalized travel experiences** and interactions with friends during the trip.
+
+#### Through our research, we found several key issues:
+
+1. **Changing travel habits**: College students' travel habits have changed. They are more inclined to look for **unique niche attractions** and focus on the experience of travel rather than just visiting traditional popular tourist attractions.
+
+2. **Mobile devices as primary tools**: Mobile devices have become the main tool for college students to plan their travels. However, existing travel applications usually only support personal use and lack **multi-person online collaboration functions**. This means that when they plan a trip with friends, they often need to rely on **social media** or multiple applications to complete these operations.
+
+3. **Importance of social interaction**: Social interaction is crucial for college students. They not only want to get travel advice through **social media**, but also want to stay interactive with friends throughout the trip. Traditional travel applications don’t address this need well.
+
+#### Design Solution：
+
+Based on these research findings, our design solution particularly emphasizes the two core concepts of **Mobile** and **Social**:
+
+- **Mobile Design**: We developed an application that allows users to create, modify, and view travel plans on their **mobile phones anytime, anywhere**.
+  
+- **Social Interaction**: We designed a **multi-person online editing function**. Users can invite friends to join the same travel plan and collaborate in real-time to modify the itinerary. The system will automatically integrate everyone's needs and generate the **optimal travel route**.
+

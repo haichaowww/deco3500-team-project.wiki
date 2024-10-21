@@ -14,6 +14,9 @@ In contemporary college students and young people's travel planning process, the
 In order to deal with these problems, we have developed a multi-user collaborative smart travel planning application. The application integrates functions such as smart itinerary planning, bill management, real-time smart map planning, and navigation, aiming to improve the efficiency and convenience of multi-person travel planning, especially to enhance the experience of social interaction and mobile operation. Users can enjoy the convenience of smart planning through real-time collaborative itinerary planning, synchronously update attraction information, and communicate instantly through the built-in chat room function. In addition, the bill management function helps team members automatically record and share travel expenses to avoid financial disputes. The item list function reminds users to pack their luggage better. The map function helps users plan their daily trips better by optimizing the navigation display.
 
 ## 3. Design Process
+<img width="301" alt="image" src="https://github.com/user-attachments/assets/4591d104-1c92-4749-9ef8-bc5067ae523d">
+[截图]
+
 #### Method and research overview
 During the design process, we first collected users' pain points and needs in travel planning through questionnaires and target user interviews. We observed users' daily travel planning processes, especially the problems they encountered when using different platforms to collect and compare information. These research results give us key directions for defining product requirements and functional priorities.
 #### Evolution of design thinking

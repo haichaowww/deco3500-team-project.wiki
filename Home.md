@@ -1,4 +1,4 @@
-# Travel with Me —— Collaborative Travel Planning for Young People
+# Travel with Me -<br>Collaborative Travel Planning for Young People
 ###  URL of GitHub repository: https://github.com/haichaowww/deco3500-team-project/wiki
 ###  Team number: 19
 ###  Team name: 7
@@ -19,8 +19,8 @@
 https://github.com/user-attachments/assets/9bfb71e0-1854-4abe-b919-baaf637e9783
 
 ## 2. Summary of Domain
-[View in Wiki-03](https://github.com/haichaowww/deco3500-team-project/wiki/03%E2%80%90Domain,-users-&-opportunities)
-[View in Wiki-08](https://github.com/haichaowww/deco3500-team-project/wiki/08%E2%80%90Target-Users)
+### [View in Wiki-03-Domain, users & opportunities](https://github.com/haichaowww/deco3500-team-project/wiki/03%E2%80%90Domain,-users-&-opportunities)
+### [View in Wiki-08‐Target Users](https://github.com/haichaowww/deco3500-team-project/wiki/08%E2%80%90Target-Users)
 ### What is the problem?
 In contemporary college students and young people's travel planning process, there are pain points such as scattered information, inconvenient communication, and complex cost settlement. Existing tools often distribute information such as air tickets, hotels, and attractions on multiple platforms, causing users to face cumbersome operations when planning a trip together. In addition, problems such as inconsistent opinions among team members, lack of understanding of the location information/transportation of travel destination attractions, and lack of real-time communication tools have further increased the difficulty and confusion of team travel planning. Cost settlement is also a significant problem. Traditional settlement methods are prone to uneven sharing, unclear communication, and omissions, resulting in financial disputes that affect the mood of fellow travellers.
 ### How to solve it?
@@ -41,9 +41,9 @@ Although our application has achieved specific social interaction and functional
 
 ## 4. User Evaluation
 ### User Testing Summary
-[view in Wiki-05‐Questionnaire](https://github.com/haichaowww/deco3500-team-project/wiki/05%E2%80%90Questionnaire)
-[view in Wiki-06‐Interview](https://github.com/haichaowww/deco3500-team-project/wiki/06%E2%80%90Interview)
-[view in Wiki-07‐Observation](https://github.com/haichaowww/deco3500-team-project/wiki/07%E2%80%90Observation)
+### [View in Wiki-05‐Questionnaire](https://github.com/haichaowww/deco3500-team-project/wiki/05%E2%80%90Questionnaire)
+### [View in Wiki-06‐Interview](https://github.com/haichaowww/deco3500-team-project/wiki/06%E2%80%90Interview)
+### [View in Wiki-07‐Observation](https://github.com/haichaowww/deco3500-team-project/wiki/07%E2%80%90Observation)
 
 #### Objectives and Methods
 During the project design process, we adopted quantitative and qualitative research methods. We obtained much feedback through user questionnaires, target user interviews, and observation of user behaviour in daily travel planning. These studies helped us better understand the problems encountered by users in the travel planning process, especially the pain points in using multi-platform tools for information collection, communication, and cost management. We further conducted a low-fidelity prototype design and asked users to conduct actual tests to collect their suggestions and feedback on actual use.
@@ -68,7 +68,7 @@ Most users (71.79%) hope the travel planning APP has personalized 	recommendatio
 4. Information overload: Users need to process much information and find it difficult to make decisions.
 ### User Feedback Improvements 
 
-[view in Wiki-09‐Prototype](https://github.com/haichaowww/deco3500-team-project/wiki/09%E2%80%90Prototype)
+### [View in Wiki-09‐Prototype](https://github.com/haichaowww/deco3500-team-project/wiki/09%E2%80%90Prototype)
 
 #### Based on user feedback, we iterated the prototype several times. The following is the feedback from users in the prototype test and the improvements we made:
 1. UI Discoverability: Users had difficulty finding the "Add" button when adding attractions. We solved this problem by increasing the prominence of the "+" icon.
@@ -82,13 +82,13 @@ Through repeated user testing and improvement iterations, we successfully incorp
 [view in Wiki-14‐Tradeshow User Evaluation](https://github.com/haichaowww/deco3500-team-project/wiki/14%E2%80%90Tradeshow-User-Evaluation)
 
 ## Project Task Allocation
-[view in Wiki-02‐Weekly Progress and Project Task Allocation](https://github.com/haichaowww/deco3500-team-project/wiki/02%E2%80%90Weekly-Progress-and-Project-Task-Allocation)
+### [View in Wiki-02‐Weekly Progress and Project Task Allocation](https://github.com/haichaowww/deco3500-team-project/wiki/02%E2%80%90Weekly-Progress-and-Project-Task-Allocation)
 
 ## Ethical Disclaimer
-[view in Wiki-11‐Ethical disclaimer](https://github.com/haichaowww/deco3500-team-project/wiki/11%E2%80%90Ethical-disclaimer)
+### [View in Wiki-11‐Ethical disclaimer](https://github.com/haichaowww/deco3500-team-project/wiki/11%E2%80%90Ethical-disclaimer)
 
 ## References
-[view in Wiki-15‐References](https://github.com/haichaowww/deco3500-team-project/wiki/15%E2%80%90References)
+### [View in Wiki-15‐References](https://github.com/haichaowww/deco3500-team-project/wiki/15%E2%80%90References)
 
 
 

@@ -30,6 +30,9 @@ In order to deal with these problems, we have developed a multi-user collaborati
 <img width="301" alt="image" src="https://github.com/user-attachments/assets/4591d104-1c92-4749-9ef8-bc5067ae523d">
 <img width="236" alt="image" src="https://github.com/user-attachments/assets/6444dfaf-1ad0-4306-8ed8-1d03dcf8e844">
 
+### [View in Wiki-04‐Design Proposal‐presentation](https://github.com/haichaowww/deco3500-team-project/wiki/04%E2%80%90Design-Proposal%E2%80%90presentation)
+### [View in Wiki-10‐Design Prototype‐presentations](https://github.com/haichaowww/deco3500-team-project/wiki/10%E2%80%90Design-Prototype%E2%80%90presentations)
+
 #### Method and research overview
 During the design process, we first collected users' pain points and needs in travel planning through questionnaires and target user interviews. We observed users' daily travel planning processes, especially the problems they encountered when using different platforms to collect and compare information. These research results give us key directions for defining product requirements and functional priorities.
 #### Evolution of design thinking
@@ -81,10 +84,10 @@ During the final presentation, user feedback once again verified the functional 
 Through repeated user testing and improvement iterations, we successfully incorporated user feedback into the project design, significantly improving the user experience and actual use value of the application.
 [view in Wiki-14‐Tradeshow User Evaluation](https://github.com/haichaowww/deco3500-team-project/wiki/14%E2%80%90Tradeshow-User-Evaluation)
 
-## Project Task Allocation
+## 5. Project Task Allocation
 ### [View in Wiki-02‐Weekly Progress and Project Task Allocation](https://github.com/haichaowww/deco3500-team-project/wiki/02%E2%80%90Weekly-Progress-and-Project-Task-Allocation)
 
-## Ethical Disclaimer
+## 6. Ethical Disclaimer
 ### [View in Wiki-11‐Ethical disclaimer](https://github.com/haichaowww/deco3500-team-project/wiki/11%E2%80%90Ethical-disclaimer)
 
 ## References

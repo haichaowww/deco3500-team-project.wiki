@@ -9,7 +9,7 @@
 #### Boyu Peng-47190746
 #### Xixi Hu-48647292
 
-### [View in Wiki-01‐Team Charter](https://github.com/haichaowww/deco3500-team-project/wiki/03%E2%80%90Domain,-users-&-opportunities)
+### [View in Wiki-01‐Team Charter](https://github.com/haichaowww/deco3500-team-project/wiki/01%E2%80%90Team-Charter)
 
 ## 1. Tradeshow-promotional materials & prototype videos
 ![Tradeshow1](https://github.com/user-attachments/assets/b3c4273b-aaf4-4028-b37f-ee943ee34f50)

@@ -15,8 +15,8 @@
 ![Tradeshow1](https://github.com/user-attachments/assets/b3c4273b-aaf4-4028-b37f-ee943ee34f50)
 ![Tradeshow2](https://github.com/user-attachments/assets/371dd9aa-5c15-4496-8bf6-536aff3b5c22)
 ### [View Digital Poster & Brochure](https://github.com/haichaowww/deco3500-team-project/wiki/13%E2%80%90Tradeshow-materials)
-
 https://github.com/user-attachments/assets/9bfb71e0-1854-4abe-b919-baaf637e9783
+### [View in Wiki-13‐Tradeshow materials](https://github.com/haichaowww/deco3500-team-project/wiki/13%E2%80%90Tradeshow-materials)
 
 ## 2. Summary of Domain
 ### [View in Wiki-03-Domain, users & opportunities](https://github.com/haichaowww/deco3500-team-project/wiki/03%E2%80%90Domain,-users-&-opportunities)
